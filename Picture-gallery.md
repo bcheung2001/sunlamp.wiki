@@ -18,3 +18,7 @@ Welcome to the sunlamp wiki!
 ![devpost2](https://github.com/bcheung2001/sunlamp/assets/46404984/da012476-5d0b-44b7-9945-39e1f05540de)
 
 ![devpost3](https://github.com/bcheung2001/sunlamp/assets/46404984/646f4bec-0938-41b6-9fe0-a2bb48be6309)
+
+## Working prototype
+
+![20231105_150518](https://github.com/bcheung2001/sunlamp/assets/46404984/bfc057f3-75fa-4496-a132-291581b69c1b)
